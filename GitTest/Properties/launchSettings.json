@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "GitTest (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "GitTest (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
